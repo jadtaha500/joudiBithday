@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 20th Birthday, Joudi!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at center, #2e004f 0%, #1a002e 100%);
+            color: #fff;
+            text-align: center;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Animated Shimmering Background */
+        .stars {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 0;
+            background: transparent;
+        }
+
+        header {
+            background: linear-gradient(to bottom, rgba(123, 31, 162, 0.4), transparent);
+            padding: 100px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            background: linear-gradient(to right, #fbc02d, #fff9c4, #fbc02d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            animation: fadeIn 2.5s ease-in-out;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: -50px auto 50px auto;
+            padding: 50px 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 2;
+        }
+
+        h2 { 
+            color: #fbc02d; 
+            font-size: 2.2em; 
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .message-box {
+            font-size: 1.25em;
+            line-height: 1.9;
+            padding: 30px;
+            background: rgba(123, 31, 162, 0.2);
+            border-right: 4px solid #fbc02d;
+            border-left: 4px solid #fbc02d;
+            margin: 40px 0;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 2px solid rgba(251, 192, 45, 0.3);
+        }
+        
+        .photo:hover {
+            transform: scale(1.1) translateY(-10px);
+            border-color: #fbc02d;
+            box-shadow: 0 20px 40px rgba(251, 192, 45, 0.2);
+        }
+
+        .cake-section {
+            margin: 60px 0;
+            padding: 30px;
+            border-radius: 25px;
+            background: linear-gradient(45deg, rgba(123, 31, 162, 0.3), rgba(251, 192, 45, 0.1));
+            border: 1px solid rgba(251, 192, 45, 0.2);
+        }
+
+        .cake-photo {
+            max-width: 350px;
+            border-radius: 20px;
+            border: 5px solid #fbc02d;
+            box-shadow: 0 0 30px rgba(251, 192, 45, 0.3);
+            margin-top: 20px;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #7b1fa2, #9c27b0);
+            color: #fff;
+            border: 2px solid #fbc02d;
+            padding: 18px 45px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 15px;
+            transition: 0.4s;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn:hover { 
+            background: #fbc02d; 
+            color: #2e004f; 
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(251, 192, 45, 0.4);
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <audio id="mySong" loop>
+        <source src="birthday_song.mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        <h1>Happy 20th Birthday, Joudi! 🌟</h1>
+        <p style="font-size: 1.6em; color: #fbc02d; opacity: 0.9;">May 12, 2006 • To the most amazing girl • Celebrating 3 Years Together</p>
+        
+        <div class="music-section">
+            <button class="btn" onclick="toggleMusic()" id="musicBtn">🎵 Play Her Song</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Our Journey Together ✨</h2>
+        
+        <div class="message-box">
+            <strong>My dearest Joudi,</strong><br><br>
+            I can't believe it's already been three years of celebrating your birthday together. Watching you grow and step into your 20s is such a beautiful privilege. You mean the world to me, and I wanted to make this milestone extra special. Here's to many more years, many more birthdays, and endless love!
+        </div>
+
+        <div class="gallery">
+            <img src="photo1.jpeg" alt="Memory 1" class="photo">
+            <img src="photo2.jpeg" alt="Memory 2" class="photo">
+            <img src="photo3.jpeg" alt="Memory 3" class="photo">
+        </div>
+
+        <div class="cake-section">
+            <h2>The Special Birthday Cake 🍰</h2>
+            <p style="opacity: 0.8;">Handpicked with love for the girl who deserves everything.</p>
+            <img src="cake.jpeg" alt="Joudi's Cake" class="cake-photo">
+        </div>
+
+        <button class="btn" onclick="alert('I love you more than words can say, Joudi! Happy 20th! ❤️')">Click for a Surprise</button>
+    </div>
+
+    <script>
+        var song = document.getElementById("mySong");
+        var btn = document.getElementById("musicBtn");
+        
+        function toggleMusic() {
+            if (song.paused) {
+                song.play();
+                btn.innerHTML = "⏸ Stop Music";
+            } else {
+                song.pause();
+                btn.innerHTML = "🎵 Play The Song";
+            }
+        }
+
+        // Create random twinkling stars in the background
+        const starContainer = document.querySelector('.stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.style.position = 'absolute';
+            star.style.width = '2px';
+            star.style.height = '2px';
+            star.style.background = '#fbc02d';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.opacity = Math.random();
+            star.style.borderRadius = '50%';
+            starContainer.appendChild(star);
+        }
+    </script>
+
+</body>
+</html>
